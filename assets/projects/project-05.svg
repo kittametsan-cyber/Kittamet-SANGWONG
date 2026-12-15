@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Run Arun Minimart 4.0</title><desc id="desc">Abstract minimart project cover</desc>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#fff5d9"/><stop offset="1" stop-color="#ffe49a"/></linearGradient></defs>
+  <rect width="1200" height="700" rx="28" fill="url(#g)"/><path d="M220 280h720l-45 245H265z" fill="#fff" stroke="#b27b00" stroke-width="12"/><path d="M180 280h800l-50-105H230z" fill="#f2b632" stroke="#b27b00" stroke-width="12"/><path d="M310 175v105m145-105v105m145-105v105m145-105v105m145-105v105" stroke="#fff" stroke-width="30"/><g fill="#176b87"><rect x="340" y="350" width="110" height="110" rx="12"/><rect x="500" y="350" width="110" height="110" rx="12"/><rect x="660" y="350" width="110" height="110" rx="12"/></g>
+  <text x="72" y="620" fill="#172033" font-family="Arial,sans-serif" font-size="46" font-weight="700">RUN ARUN MINIMART</text><text x="73" y="665" fill="#9a6900" font-family="Arial,sans-serif" font-size="22">PHP · MYSQL · POS · PWA</text>
+</svg>

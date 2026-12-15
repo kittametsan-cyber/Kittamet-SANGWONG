@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Spotify Churn Analysis</title><desc id="desc">Abstract data analysis project cover</desc>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#f1edff"/><stop offset="1" stop-color="#d9d1ff"/></linearGradient></defs>
+  <rect width="1200" height="700" rx="28" fill="url(#g)"/><path d="M120 495l155-125 135 62 170-188 150 80 185-160" fill="none" stroke="#6857c9" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 545h860" stroke="#172033" stroke-width="4" opacity=".25"/><g fill="#fff" stroke="#6857c9" stroke-width="10"><circle cx="275" cy="370" r="18"/><circle cx="410" cy="432" r="18"/><circle cx="580" cy="244" r="18"/><circle cx="730" cy="324" r="18"/><circle cx="915" cy="164" r="18"/></g>
+  <text x="72" y="620" fill="#172033" font-family="Arial,sans-serif" font-size="46" font-weight="700">SPOTIFY CHURN</text><text x="73" y="665" fill="#6857c9" font-family="Arial,sans-serif" font-size="22">PYTHON · DATA ANALYSIS</text>
+</svg>
